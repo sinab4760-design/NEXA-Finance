@@ -36,5 +36,4 @@ jobs:
         with:
           name: NEXA-Finance-APK
           path: build/outputs/apk/debug/*.apk
-          if-no-files-foun
-          d: error
+          if-no-files-found: error
